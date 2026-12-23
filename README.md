@@ -4,4 +4,4 @@
 
 [Открыть файл](./HW2_SMS.ipynb)
 
-[Источник данных — SMS Spam Collection](https://archive.ics.uci.edu/dataset/228/sms+spam+collection) · [Скачать данные](./SMSSpamCollection)
+[Источник данных - SMS Spam Collection](https://archive.ics.uci.edu/dataset/228/sms+spam+collection) · [Скачать данные](./SMSSpamCollection)
